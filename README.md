@@ -1,16 +1,34 @@
 ## Hi there 👋
+<h2 align="center">⚡ Roshan | r4sh7n  ⚡</h2>
+<p align="center">Hacker by Hobby • Developer by Choice • Security Researcher</p>
 
-<!--
-**r4sh7n/r4sh7n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🧩 About Me
+- 🐞 Web & Network Pentester  
+- 🔥 Web3 Security Learner  
+- 🧠 Obsessed with Bug Bounties & Protocol-Level Exploits  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Skills
+- **Pentesting:** Web, API, Network, Thick Client  
+- **Tools:** BurpSuite, Metasploit, Nmap, Gobuster, SQLMap  
+- **Languages:** Python, C++, Bash, JavaScript  
+- **Domains:** Web3, Blockchain Security, Reverse Engineering  
+
+---
+
+### 🚀 Current Focus
+- CPTS  
+- OSCP-style exploitation  
+- Writing exploit notes & automation scripts  
+
+---
+
+### 📫 Contact  
+(Will update here soon…)
+
+---
+
+
